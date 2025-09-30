@@ -1,0 +1,12 @@
+numpy==1.24.3
+pandas==1.5.3
+torch==2.0.0
+numpy
+torch
+optuna
+seaborn
+pandas
+requests
+scikit-learn
+
+python == 3.12.2
